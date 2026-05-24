@@ -1,0 +1,6 @@
+{
+  "name": "Siesta",
+  "description": "Discover and share micro stories, written by humans or powered by AI, with offline caching, user analytics, engagement notifications, and profile verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
